@@ -17,8 +17,7 @@ What I'm working on
 
 🏆 Hackathons and competitions with my team, including Smart India Hackathon 2026.
 
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=Nivi61&theme=dark&hide_border=false)<br/>
+
 
 
 
